@@ -1,0 +1,112 @@
+.why-section {
+    background: rgb(0, 0, 0);
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+    overflow: visible;
+    min-height: 100vh;
+  }
+  
+  .why-header {
+    margin-bottom: 50px;
+  }
+  
+  .why-subtitle {
+    display: block;
+    font-size: 34px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #d400ff;
+    margin-top: -20px;
+  }
+  
+  .why-title {
+    font-size: 76px;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  
+  .why-desc {
+    color: #aaa;
+    max-width: 700px;
+    margin: 15px auto 0;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 35px;
+    max-width: 1100px;
+   
+    margin: 0 auto;
+    overflow-y: visible;
+  }
+  
+  .why-card {
+    background: linear-gradient(135deg, #111 0%, #0c0c0c 100%);
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .why-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(212, 0, 255, 0.4);
+  }
+  
+  .why-icon {
+    font-size: 28px;
+    color: #c300ff;
+    margin-bottom: 15px;
+  }
+  
+  .why-card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  .why-card-desc {
+    font-size: 14px;
+    color: #aaa;
+    line-height: 1.6;
+  }
+  
+  .why-tags {
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  
+  .why-tag {
+    background: #111;
+    border: 1px solid #222;
+    color: #ccc;
+    font-size: 14px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  .why-tag:hover {
+    background: rgba(77, 166, 255, 0.2);
+    color: #c112ec;
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+  }
+  
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  

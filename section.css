@@ -1,0 +1,321 @@
+.section {
+    background: linear-gradient(
+    180deg,
+    #000000 0%,    /* same as hero end */
+    #000000 100%   /* fade deeper into space */
+  );
+                 /* deep dark purple to match EarthDashboard */
+   
+    padding-top: 1rem;
+    min-height: 80vh;
+    position: relative;
+    z-index: 1;
+    background-size: cover;
+  }
+  
+  
+  /* Add subtle glowing particles background */
+  .section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.3;
+    z-index: 0;
+  }
+  
+  .section-header {
+    margin-bottom: 8rem;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .section-title {
+    font-size: 4.2rem;
+    font-weight: 900;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 4px;
+    color: #fff;
+    background: linear-gradient(80deg, rgb(206, 206, 206), #ffffff, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 3s linear infinite;
+    margin-bottom: 50px;
+    margin-top: -29px;
+  }
+  
+  /* Gradient shine animation */
+  @keyframes shine {
+    0% { background-position: -200px 0; }
+    100% { background-position: 200px 0; }
+  }
+  
+  .section-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+  
+  .btn {
+    padding: 0.9rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .btn.primary {
+    background: linear-gradient(135deg, #7c3aed, #9f5eff);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.5);
+  }
+  
+  .btn.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.8);
+  }
+  
+  .btn.secondary {
+    background: transparent;
+    border: 2px solid #9f5eff;
+    color: #fff;
+  }
+  
+  .btn.secondary:hover {
+    background: #7c3aed;
+    border-color: #7c3aed;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.6);
+  }
+  
+  
+
+  
+  
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 9.5rem;
+    position: relative;
+    z-index: 2;
+    margin-top: 3rem;
+  }
+  
+  /* Universe.io inspired card */
+  .outer {
+    width: 400px;
+    height: 350px;
+    border-radius: 10px;
+    padding: 1px;
+    background: radial-gradient(circle 230px at 0% 0%, #ffffff, #0c0d0d);
+    position: relative;
+    margin: auto;
+  }
+  
+  .dot {
+    width: 5px;
+    aspect-ratio: 1;
+    position: absolute;
+    background-color: #fff;
+    box-shadow: 0 0 10px #ffffff;
+    border-radius: 100px;
+    z-index: 2;
+    right: 10%;
+    top: 10%;
+    animation: moveDot 6s linear infinite;
+  }
+  
+  @keyframes moveDot {
+    0%,100% { top: 10%; right: 10%; }
+    25% { top: 10%; right: calc(100% - 35px); }
+    50% { top: calc(100% - 30px); right: calc(100% - 35px); }
+    75% { top: calc(100% - 30px); right: 10%; }
+  }
+  
+  .card {
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border-radius: 9px;
+    border: solid 1px #a50aff;
+    background: radial-gradient(circle 280px at 0% 0%, #444444, #0c0d0d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #fff;
+    position: relative;
+  }
+  
+  .ray {
+    width: 220px;
+    height: 45px;
+    border-radius: 100px;
+    position: absolute;
+    background-color: #696666;
+    opacity: 0.4;
+    box-shadow: 0 0 50px rgb(78, 76, 78);
+    filter: blur(10px);
+    transform-origin: 10%;
+    top: 0%;
+    left: 0;
+    transform: rotate(40deg);
+  }
+  
+  .card .text {
+    font-weight: bolder;
+    font-size: 2rem;
+    background: linear-gradient(45deg, #000000 4%, #fff, #000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .line {
+    width: 100%;
+    height: 1px;
+    position: absolute;
+    background-color: #2c2c2c;
+  }
+  .topl { top: 10%; background: linear-gradient(90deg, #888888 30%, #1d1f1f 70%); }
+  .bottoml { bottom: 10%; }
+  .leftl { left: 10%; width: 1px; height: 100%; background: linear-gradient(180deg, #747474 30%, #222424 70%); }
+  .rightl { right: 10%; width: 1px; height: 100%; }
+  
+  .card p {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    opacity: 0.85;
+  }
+  
+ 
+  .section-with-lines {
+    position: relative;
+  }
+  .connecting-lines {
+    position: absolute;
+    top: 10;
+    left: -120px;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .connecting-lines1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  /* 🔥 Scroll Reveal Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+  }
+  
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .reveal.left {
+    transform: translateX(-50px);
+  }
+  
+  .reveal.right {
+    transform: translateX(50px);
+  }
+  
+  .reveal.left.active,
+  .reveal.right.active {
+    transform: translateX(0);
+  }
+  
+  .form-fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0b0b0b; /* dark background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+  }
+  
+  /* Fade Animations */
+.fade-container {
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  
+  .fade-container.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .fade-container.hide {
+    opacity: 0;
+    transform: translateY(-20px);
+    pointer-events: none;
+  }
+  
+  /* Fullscreen Form with Fade-in */
+  .form-fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0b0b0b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    opacity: 0;
+    animation: fadeIn 0.6s forwards;
+  }
+  
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+    }
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+  }
+  
+  
+  
+  
+  
+  
+  
+  

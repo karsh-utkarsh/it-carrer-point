@@ -1,0 +1,91 @@
+.headline {
+    background: #000;           /* Black theme */
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 1 rem;
+  }
+  
+  .headline-title {
+    font-size: clamp(6.5rem,6vw,10rem);     /* Huge headline */
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 1rem;
+    margin-top: -10PX;
+  }
+  
+  .headline-image {
+    max-width: 90%;
+    width: 700PX;
+    height: auto;
+    background: transparent;
+    margin: -12.5rem auto 0 auto;
+  display: block;
+  }
+/* Default (Mobile) */
+.founder-note {
+    background: transparent;
+    color: #fff;
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 0%;   /* mobile centered */
+    margin-top: -30%;  /* mobile positioning */
+  }
+  
+  /* For tablets and up */
+  @media (min-width: 768px) {
+    .founder-note {
+      margin-left: -20%;   /* shift left */
+      margin-top: -10%;    /* raise up */
+    }
+  }
+  
+  /* For desktop (large screens) */
+  @media (min-width: 1024px) {
+    .founder-note {
+      margin-left: -70%;   /* like your original design */
+      margin-top: -50%;
+    }
+  }
+  
+  
+  .founder-content {
+    max-width: 700px; /* keeps text readable, prevents single long line */
+    text-align: left;
+  }
+  
+  .founder-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(90deg, #9f5eff, #ff3ec9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .founder-message {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: #ccc;
+  }
+  
+  .highlight {
+    color: #ff8bff;
+    font-weight: 700;
+  }
+  
+  .founder-signature {
+    margin-top: 1.5rem;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #aaa;
+  }
+  /* Timeline Section */
+
+   

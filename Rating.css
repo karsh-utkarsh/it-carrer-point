@@ -1,0 +1,42 @@
+/* Star Rating Styles - Dark Theme */
+.rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    direction: rtl; /* makes stars fill right-to-left */
+  }
+  
+  .rating:not(:checked) > input {
+    position: absolute;
+    appearance: none;
+  }
+  
+  .rating:not(:checked) > label {
+    cursor: pointer;
+    font-size: 2.2rem;
+    color: #444; /* dark gray by default */
+    transition: color 0.3s ease;
+  }
+  
+  .rating:not(:checked) > label:before {
+    content: '★';
+  }
+  
+  .rating > input:checked ~ label {
+    color: #ffa723; /* active stars */
+  }
+  
+  .rating:not(:checked) > label:hover,
+  .rating:not(:checked) > label:hover ~ label {
+    color: #ff9e0b; /* hover effect */
+  }
+  
+  .rating > input:checked + label:hover,
+  .rating > input:checked + label:hover ~ label,
+  .rating > input:checked ~ label:hover,
+  .rating > input:checked ~ label:hover ~ label,
+  .rating > label:hover ~ input:checked ~ label {
+    color: #e58e09; /* hover effect when already checked */
+  }
+  
